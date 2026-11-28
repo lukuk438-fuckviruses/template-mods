@@ -1,0 +1,51 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"win": "2.2074",
+		"android": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "yourname.ship-spin-hitbox-bot",
+	"name": "Ship Spin & Hitbox Bot",
+	"version": "v1.0.0",
+	"developer": "YourName",
+	"description": "Makes your ship spin whenever you fly (saved between sessions) and adds a hitbox bot (press M) that shows hitboxes and where to jump.",
+	"repository": "https://github.com/yourname/ship-spin-hitbox-bot",
+	"settings": {
+		"ship-rotate": {
+			"type": "bool",
+			"default": true,
+			"name": "Spin ship icon",
+			"description": "Continuously rotates your ship while you fly. Stays on until you turn it off. Also toggleable from the pause menu."
+		},
+		"rotate-speed": {
+			"type": "float",
+			"default": 1.0,
+			"min": 0.1,
+			"max": 5.0,
+			"name": "Spin speed",
+			"description": "Rotations per second.",
+			"control": { "input": true, "slider": true }
+		},
+		"bot-range": {
+			"type": "float",
+			"default": 700.0,
+			"min": 200.0,
+			"max": 2000.0,
+			"name": "Hitbox bot range",
+			"description": "How far ahead of the player (in game units) hitboxes and jump hints are drawn.",
+			"control": { "input": true, "slider": true }
+		},
+		"bot-airtime": {
+			"type": "float",
+			"default": 0.39,
+			"min": 0.2,
+			"max": 0.8,
+			"name": "Jump airtime (seconds)",
+			"description": "Estimated time a cube spends in the air per jump. Tweak if the JUMP marker feels early/late.",
+			"control": { "input": true, "slider": true }
+		}
+	},
+	"tags": ["gameplay", "utility", "visual"]
+}
